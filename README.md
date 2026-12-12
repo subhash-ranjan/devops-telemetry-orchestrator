@@ -1,2 +1,2 @@
-# devops-telemetry-orchestrator
+# Devops Telemetry Orchestrator
 devops-telemetry-orchestrator
